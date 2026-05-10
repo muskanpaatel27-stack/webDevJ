@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        // hoisting
+
+         // in case of var  
+        
+         //console.log(a)
+         //var a
+          
+         // in case of let and const 
+         //console.log(b)
+          //let b   
+
+          // in case of simple function
+         
+
+
+          // arrow function 
+          //sun()
+          //var sun=()=>{
+           // console.log("meeee")  // function is not defined error
+          //}   
+
+         // sunn()
+          //let sunn=()=>{
+           //// console.log("mwwww") // intialisation error
+         // }   
+
+
+////////ARRAYs METHODS/////
+   let arr=[1,2,3,4,5] 
+   //console.log(arr.length)  // it gives length p+of array
+
+   //arr.push(9)
+   //console.log(arr) // it adds the element in array from last
+
+  //arr.pop(4)
+  //console.log(arr) // it delete the elements in array from last 
+
+  //arr.unshift(0) // it also add elenents in array but from start
+  //console.log(arr,"unshiftt");
+
+//arr.shift()   // it also delete elements in array but from start
+ // console.log(arr,"shift");
+
+
+   //console.log(arr.includes(11,"kyaaa"));
+   //console.log(arr.indexOf(5));
+
+ 
+
+   //arr.find((a)=>{
+    //return a==5
+  // })  
+
+
+  // arr.forEach((a,b,c)=>{
+    //console.log(c,"foreach") // a gives value of element  b gives index no and c gives whole array
+   //return a
+//})  
+
+  // let val=arr.forEach((a)=>{  // for each does not return anything it also does not modify in any array
+   // return a
+    
+   //console.log(a,'foreach') 
+   //})  
+   /// difference b/w map and foreach is foreach modify given array and map forms new array
+
+
+
+
+ let arr1= arr.map((a,b,c)=>{  // it always return a new array
+    
+    //console.log(c) 
+    return a*2
+  })  
+  console.log(arr1,'seee')
+
+
+  // filter has loops and condition both  it also creates a new array
+
+ let filtered= arr.filter((a,b,c)=>{
+    return a>3
+ })
+ console.log(filtered,"seennnnn")  
+
+
+
+ // arr.reduce
+ let sum= arr.reduce((a,b,c,d)=>{  // c represents index no and d represents array
+    console.log(a,'i am a')    // in it default value of a is 10 
+    console.log(b,'i am b')    // if default value of a is not given then it considered arrrays first value as its default value 
+
+    return a+b
+ },10)  
+ console.log(sum,'whats it ')     
+ /// qqqqq
+
+ arr=[1,2,3,5,53,6,3,6,345,2] 
+ let filtere=arr.filter((a,b,c)=>{
+    return a>2
+ }) 
+  arr1=[3,5,53,6,6,345]
+   let filteree=arr1.filter((a,b,c)=>{
+    return a%2==0
+   }) 
+   console.log(filteree,'se')  
+   arr2=[6,6] 
+   let sum =arr2.reduce((a,d,c,d)=>{
+    return a+b
+   }) 
+   console.log(sum)
+
+
+    </script>
+    
+</body>
+</html>
